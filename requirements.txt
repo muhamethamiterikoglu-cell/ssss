@@ -1,0 +1,6 @@
+Flask
+yfinance
+pandas
+numpy
+opencv-python-headless
+scipy
